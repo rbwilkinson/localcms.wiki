@@ -7,5 +7,6 @@ user: admin
 pass: admin
 
 Support the project if you wish.
+Improve it. Wreck it.
 
 
